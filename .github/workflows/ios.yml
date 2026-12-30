@@ -1,0 +1,29 @@
+name: Swaram checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: swaram-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  iphone:
+    name: Build and inspect iOS release
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check project, model files, and website
+        run: |
+          python3 Scripts/check-project.py
+          python3 -B Tests/test_packaging.py
+          python3 Scripts/site.py --check
+      - name: Archive without signing or uploading
+        run: Scripts/ios-archive.sh
+      - name: Run local audio, recognition and library checks
+        run: Scripts/check.sh
