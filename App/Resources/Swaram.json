@@ -1,0 +1,53 @@
+{
+  "publisher": "Bodhish Thomas",
+  "email": "hey@bodhish.in",
+  "website": "https://swaram.bodhish.in",
+  "en": {
+    "support": "Help & support",
+    "policy": "Privacy policy",
+    "intro": "Record a speech in Malayalam, read it at your own pace and tap a paragraph to hear it again.",
+    "privacyIntro": "Your speech library stays on your device. Swaram does not send your audio or transcripts to the developer, an AI service or an analytics provider.",
+    "contact": "Contact support",
+    "contactNote": "Include your device model, system version and what happened. Please leave private recordings and transcripts out of your email.",
+    "questions": [
+      {"heading": "How do I record a speech?", "body": "Tap the microphone and allow access when prompted. Check that the timer is moving. Tap Pause to take a break, Resume to continue and Finish to save. Get permission from the people you record."},
+      {"heading": "Can I lock my iPhone while recording?", "body": "Yes. Check Settings → Background recording before starting. With it on, you can switch apps or lock your screen. Calls, other audio apps or force-quitting can interrupt a recording. Make a short test in the room first and allow about 115 MB per hour."},
+      {"heading": "Why is the transcript still processing?", "body": "Live text is a draft. After you tap Finish, Swaram transcribes the full recording. Keep the app open and allow more time for long speeches. If transcription fails, tap Try again. The saved audio is independent of the transcript."},
+      {"heading": "How do I read or correct a transcript?", "body": "Open a speech and tap Read. Tap a paragraph to listen, or use the text controls to change the size and page color. Return to the transcript and tap the pencil to edit. Check names and mixed-language passages against the audio before sharing."},
+      {"heading": "Can I import a speech or make a backup?", "body": "Use Import audio on the home screen or the tray icon above the list. Try WAV, M4A or MP3. To make a backup, open the speech, tap Share and choose audio, transcript or summary. On iPhone choose Save to Files. Back up important recordings before removing the app."},
+      {"heading": "What if the microphone is unavailable?", "body": "On iPhone open Settings → Privacy & Security → Microphone and allow Swaram. Close other recording apps and try again. You can always use Import audio without granting microphone access."}
+    ],
+    "sections": [
+      {"heading": "Recording and permission", "body": "Swaram uses the microphone when you start or resume a recording. If background recording is enabled, capture continues while your iPhone is locked or you use another app. Pause or finish to stop capture. You can turn off background recording in Swaram or revoke microphone access in your device’s privacy settings. Importing an audio file does not require microphone access."},
+      {"heading": "What stays on your device", "body": "Swaram saves your recordings, copies of files you import, titles, dates, durations, waveforms, transcripts, edits and summaries locally. It remembers settings and reading positions. It checks free storage to estimate recording time and avoid running out of space. Swaram has no account, ads, tracking or third-party analytics."},
+      {"heading": "Speech recognition and summaries", "body": "TinyASR transcribes audio on your device. Malayalam summaries use passages from the transcript. For English, Swaram can use Apple’s on-device language model when available. The app does not upload speech for training or processing. Automatic text can contain mistakes."},
+      {"heading": "Sharing and backups", "body": "You choose when to copy or export a speech. Apps and services you select handle those copies under their own policies. Your device’s backup settings may include Swaram data in local or cloud backups. Swaram does not run its own sync service."},
+      {"heading": "Retention and deletion", "body": "Recordings remain in your library until you delete them or remove the app and its data. Open a speech, choose More options → Delete speech and confirm to remove its audio, text, summary and reading position. Export files are temporary. Original imports, clipboard contents, backups and copies you shared are managed separately. The developer has no copy of your library to delete."},
+      {"heading": "Support and website", "body": "If you email support, the developer uses your email address and message to respond and resolve your request. You can request deletion of the correspondence at the address below. Opening the support website sends standard connection details, such as your IP address, to the website host, Cloudflare. The site does not use advertising or analytics scripts."}
+    ]
+  },
+  "ml": {
+    "support": "സഹായം",
+    "policy": "സ്വകാര്യതാ നയം",
+    "intro": "മലയാളത്തിൽ പ്രസംഗം റെക്കോർഡ് ചെയ്യാം. പിന്നീട് വായിക്കാം. ഒരു ഖണ്ഡികയിൽ തൊട്ടാൽ അതു വീണ്ടും കേൾക്കാം.",
+    "privacyIntro": "പ്രസംഗങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ സൂക്ഷിക്കും. ഓഡിയോയും എഴുത്തും ആപ്പ് നിർമാതാവിനോ മറ്റു സേവനങ്ങൾക്കോ സ്വരം അയയ്ക്കുന്നില്ല.",
+    "contact": "ബന്ധപ്പെടുക",
+    "contactNote": "ഉപകരണത്തിന്റെ മോഡൽ, സോഫ്റ്റ്‌വെയർ പതിപ്പ്, നേരിട്ട പ്രശ്നം എന്നിവ എഴുതുക. സ്വകാര്യ ഓഡിയോയോ പ്രസംഗത്തിന്റെ പകർപ്പോ ഇമെയിലിൽ അയയ്ക്കരുത്.",
+    "questions": [
+      {"heading": "പ്രസംഗം എങ്ങനെ റെക്കോർഡ് ചെയ്യാം?", "body": "മൈക്ക് ചിഹ്നത്തിൽ തൊടുക. ആവശ്യപ്പെടുമ്പോൾ അനുമതി നൽകുക. സമയം കൂടുന്നുണ്ടെന്ന് നോക്കുക. താൽക്കാലികമായി നിർത്താൻ ഇടവേള തൊടുക. വീണ്ടും തുടങ്ങാൻ തുടരുക തൊടുക. അവസാനം പൂർത്തിയാക്കുക തൊടുക. മറ്റുള്ളവരുടെ ശബ്ദം റെക്കോർഡ് ചെയ്യുന്നതിനു മുമ്പ് അവരുടെ അനുമതി വാങ്ങുക."},
+      {"heading": "റെക്കോർഡ് ചെയ്യുമ്പോൾ ഫോൺ ലോക്ക് ചെയ്യാമോ?", "body": "ചെയ്യാം. ക്രമീകരണങ്ങളിൽ പശ്ചാത്തല റെക്കോർഡിങ് ഓണാണെന്ന് ഉറപ്പാക്കുക. ഫോൺ കോളുകൾ വന്നാലോ മറ്റൊരു ആപ്പ് മൈക്ക് ഉപയോഗിച്ചാലോ ആപ്പ് പൂർണമായി അടച്ചാലോ റെക്കോർഡിങ് നിലയ്ക്കാം. വേദിയിൽ മുൻകൂട്ടി പരീക്ഷിക്കുക. ഒരു മണിക്കൂറിന് ഏകദേശം 115 MB വേണം."},
+      {"heading": "എഴുത്തുരൂപം ലഭിക്കാൻ വൈകുന്നതെന്തുകൊണ്ട്?", "body": "തത്സമയ എഴുത്ത് ആദ്യരൂപമാണ്. റെക്കോർഡിങ് പൂർത്തിയായാൽ സ്വരം മുഴുവൻ പ്രസംഗവും വീണ്ടും കേട്ട് എഴുതും. ആപ്പ് തുറന്നിരിക്കാൻ ശ്രദ്ധിക്കുക. നീണ്ട പ്രസംഗങ്ങൾക്ക് കൂടുതൽ സമയം വേണം. എഴുത്ത് ലഭിച്ചില്ലെങ്കിൽ വീണ്ടും ശ്രമിക്കുക തൊടുക. ഓഡിയോ പ്രത്യേകം സൂക്ഷിച്ചിട്ടുണ്ട്."},
+      {"heading": "പ്രസംഗം എങ്ങനെ വായിക്കാം, തിരുത്താം?", "body": "പ്രസംഗം തുറന്ന് വായിക്കുക തൊടുക. ഒരു ഖണ്ഡികയിൽ തൊട്ടാൽ അവിടെനിന്ന് കേൾക്കാം. അക്ഷരവലുപ്പവും പശ്ചാത്തലത്തിന്റെ നിറവും മാറ്റാം. തിരുത്താൻ തിരികെ വന്ന് പെൻസിൽ ചിഹ്നം തൊടുക. പങ്കിടുന്നതിനു മുമ്പ് പേരുകളും മറ്റു ഭാഷകളിലെ വാക്കുകളും കേട്ട് പരിശോധിക്കുക."},
+      {"heading": "ഓഡിയോ ചേർക്കാനോ പകർപ്പ് സൂക്ഷിക്കാനോ കഴിയുമോ?", "body": "ആദ്യ പേജിൽ ഓഡിയോ ചേർക്കുക എന്നതോ പട്ടികയ്ക്ക് മുകളിലെ ട്രേ ചിഹ്നമോ തൊടുക. WAV, M4A, MP3 ഫയലുകൾ പരീക്ഷിക്കാം. പകർപ്പ് സൂക്ഷിക്കാൻ പ്രസംഗം തുറന്ന് പങ്കിടുക തൊടുക. ഓഡിയോ, എഴുത്ത്, സംഗ്രഹം എന്നിവയിൽ വേണ്ടത് തിരഞ്ഞെടുത്ത് Files ആപ്പിൽ സൂക്ഷിക്കുക. ആപ്പ് നീക്കുന്നതിനു മുമ്പ് പ്രധാന പ്രസംഗങ്ങൾ പകർത്തി വയ്ക്കുക."},
+      {"heading": "മൈക്ക് പ്രവർത്തിക്കുന്നില്ലെങ്കിൽ എന്തു ചെയ്യണം?", "body": "ഐഫോണിലെ Settings → Privacy & Security → Microphone തുറന്ന് സ്വരത്തിന് അനുമതി നൽകുക. മൈക്ക് ഉപയോഗിക്കുന്ന മറ്റു ആപ്പുകൾ അടച്ചശേഷം വീണ്ടും ശ്രമിക്കുക. മൈക്കിന് അനുമതി നൽകാതെയും ഓഡിയോ ഫയലുകൾ ചേർക്കാം."}
+    ],
+    "sections": [
+      {"heading": "റെക്കോർഡിങ്ങും അനുമതിയും", "body": "നിങ്ങൾ റെക്കോർഡിങ് തുടങ്ങുകയോ തുടരുകയോ ചെയ്യുമ്പോഴാണ് സ്വരം മൈക്ക് ഉപയോഗിക്കുന്നത്. പശ്ചാത്തല റെക്കോർഡിങ് ഓണാണെങ്കിൽ ഫോൺ ലോക്ക് ചെയ്താലും മറ്റൊരു ആപ്പ് തുറന്നാലും റെക്കോർഡിങ് തുടരും. നിർത്താൻ ഇടവേള അല്ലെങ്കിൽ പൂർത്തിയാക്കുക തൊടുക. സ്വരത്തിന്റെ ക്രമീകരണങ്ങളിൽ പശ്ചാത്തല റെക്കോർഡിങ് ഓഫ് ചെയ്യാം. ഉപകരണത്തിന്റെ സ്വകാര്യതാ ക്രമീകരണങ്ങളിൽ മൈക്കിനുള്ള അനുമതി പിൻവലിക്കാം. ഓഡിയോ ഫയലുകൾ ചേർക്കാൻ മൈക്ക് ആവശ്യമില്ല."},
+      {"heading": "ഉപകരണത്തിൽ സൂക്ഷിക്കുന്ന വിവരങ്ങൾ", "body": "ഓഡിയോ, ചേർത്ത ഫയലുകളുടെ പകർപ്പുകൾ, പേരുകൾ, തീയതി, ദൈർഘ്യം, ശബ്ദതരംഗരൂപം, എഴുത്ത്, തിരുത്തലുകൾ, സംഗ്രഹം എന്നിവ ഇവിടെ സൂക്ഷിക്കും. ക്രമീകരണങ്ങളും വായിച്ചു നിർത്തിയ ഭാഗവും ഓർത്തുവയ്ക്കും. ഇനി എത്ര നേരം റെക്കോർഡ് ചെയ്യാമെന്ന് കണക്കാക്കാനും സ്ഥലക്കുറവ് ഒഴിവാക്കാനും ലഭ്യമായ സംഭരണശേഷി പരിശോധിക്കും. അക്കൗണ്ടോ പരസ്യങ്ങളോ ഉപയോക്താവിനെ പിന്തുടരുന്ന സംവിധാനങ്ങളോ ഇല്ല."},
+      {"heading": "എഴുത്തും സംഗ്രഹവും", "body": "TinyASR ഈ ഉപകരണത്തിൽ തന്നെ ഓഡിയോ എഴുത്താക്കി മാറ്റും. മലയാളത്തിലെ സംഗ്രഹത്തിന് പ്രസംഗത്തിൽ നിന്നുള്ള വാക്യങ്ങൾ തിരഞ്ഞെടുക്കും. ഇംഗ്ലീഷിൽ ലഭ്യമെങ്കിൽ ആപ്പിളിന്റെ പ്രാദേശിക ഭാഷാമോഡൽ ഉപയോഗിക്കും. പരിശീലനത്തിനോ വിശകലനത്തിനോ പ്രസംഗം പുറത്തേക്ക് അയയ്ക്കില്ല. എഴുത്തിൽ തെറ്റുകൾ വരാം."},
+      {"heading": "പങ്കിടലും ബാക്കപ്പും", "body": "എപ്പോൾ പകർത്തണം, ആരുമായി പങ്കിടണം എന്നു നിങ്ങൾ തീരുമാനിക്കും. നിങ്ങൾ തിരഞ്ഞെടുത്ത സേവനങ്ങളുടെ നയങ്ങൾ ആ പകർപ്പുകൾക്ക് ബാധകമാണ്. ഉപകരണത്തിന്റെ ക്രമീകരണങ്ങൾ അനുസരിച്ച് ബാക്കപ്പുകളിൽ ഈ വിവരങ്ങൾ ഉൾപ്പെടാം. സ്വരം സ്വന്തമായി ഉപകരണങ്ങൾക്കിടയിൽ ഫയലുകൾ കൈമാറുന്നില്ല."},
+      {"heading": "എത്രകാലം സൂക്ഷിക്കും?", "body": "നിങ്ങൾ നീക്കുന്നതുവരെയോ ആപ്പും അതിലെ വിവരങ്ങളും ഇല്ലാതാക്കുന്നതുവരെയോ പ്രസംഗങ്ങൾ ശേഖരത്തിലുണ്ടാകും. പ്രസംഗം തുറന്ന് കൂടുതൽ → പ്രസംഗം നീക്കുക തിരഞ്ഞെടുത്ത് സ്ഥിരീകരിച്ചാൽ ഓഡിയോയും എഴുത്തും സംഗ്രഹവും വായിച്ചു നിർത്തിയ സ്ഥാനവും നീങ്ങും. പങ്കിടാൻ ഒരുക്കുന്ന ഫയലുകൾ താൽക്കാലികമാണ്. ആദ്യത്തെ ഫയൽ, ക്ലിപ്പ്ബോർഡ്, ബാക്കപ്പ്, പങ്കിട്ട പകർപ്പുകൾ എന്നിവ പ്രത്യേകം നീക്കണം. നിർമാതാവിന്റെ കൈയിൽ നിങ്ങളുടെ ശേഖരത്തിന്റെ പകർപ്പില്ല."},
+      {"heading": "സഹായവും വെബ്സൈറ്റും", "body": "സഹായം തേടി ഇമെയിൽ അയച്ചാൽ മറുപടി നൽകാനും പ്രശ്നം പരിഹരിക്കാനും ഇമെയിൽ വിലാസവും സന്ദേശവും ഉപയോഗിക്കും. ഈ കത്തിടപാട് നീക്കം ചെയ്യാൻ താഴെയുള്ള വിലാസത്തിൽ ആവശ്യപ്പെടാം. വെബ്സൈറ്റ് തുറക്കുമ്പോൾ ഐപി വിലാസം പോലുള്ള വിവരങ്ങൾ സൈറ്റ് പ്രവർത്തിപ്പിക്കുന്ന Cloudflare-ന് ലഭിക്കും. സൈറ്റിൽ പരസ്യമോ ഉപയോഗം വിശകലനം ചെയ്യുന്ന സ്ക്രിപ്റ്റുകളോ ഇല്ല."}
+    ]
+  }
+}
